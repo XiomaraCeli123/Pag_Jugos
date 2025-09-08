@@ -1,0 +1,87 @@
+.btn {
+  background-color: pink;
+  font-size: 1.6rem;  /* Aumenta el tamaño de los botones */
+  padding: 1rem 2.1rem;  /* Aumenta el padding para que los botones sean más grandes */
+  border-radius: 20px;  /* Borde redondeado */
+  transition: all 0.3s ease;  /* Transición suave para los efectos */
+}
+
+/* Efecto de hover para los botones */
+.btn:hover {
+  background-color: salmon;
+  color: white;
+  border-color: saddlebrown;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);  /* Agregar sombra */
+}
+
+/* Efecto hover para btn-outline-primary */
+.btn-outline-primary:hover {
+  background-color: salmon;
+  color: white;
+  border-color: saddlebrown;
+}
+
+/* Efecto hover para btn-primary */
+.btn-primary:hover {
+  background-color: salmon;
+  border-color: saddlebrown;
+}
+
+/* Asegura que los botones tengan un borde redondeado */
+.btn {
+  border-radius: 30px;
+}
+
+/* Cambiar color al texto en el hover */
+.btn-outline-primary:hover, .btn-primary:hover {
+  color: #fff;
+}
+.nav-item {
+    border-bottom: 2px solid rgba(255, 255, 255, .3);
+}
+
+.nav-link {
+    display: block;
+    color: #fff;
+    text-transform: uppercase;
+    font-size: 1.6rem;
+    letter-spacing: 2px;
+    margin-right: -2px;
+}
+
+.nav-link:hover {
+    color: black
+}
+/* Cambia el color del texto por defecto de btn-outline-primary */
+.btn-outline-primary {
+  color: white; /* O cualquier otro color que prefieras */
+  border-color: pink; /* Opcional: color del borde por defecto */
+}
+
+/* Efecto de hover para los botones */
+.btn-outline-primary:hover {
+  background-color: salmon;
+  color: white; /* El color del texto en hover */
+  border-color: saddlebrown;
+}
+/* Estilo para cuando el botón está presionado */
+.btn-primary:active {
+  background-color: salmon; /* Cambia el color de fondo cuando se presiona */
+  border-color: pink; /* Cambia el color del borde cuando se presiona */
+}
+
+/* Elimina el borde y fondo azul al hacer clic en el botón */
+.btn-primary:focus, 
+.btn-primary:active, 
+.btn-primary:focus-visible {
+  outline: none; /* Elimina el borde de foco */
+  box-shadow: none; /* Elimina el sombreado alrededor del botón */
+  background-color: pink; /* Cambia el color de fondo a salmon */
+  border-color: pink; /* Cambia el color del borde a pink */
+}
+
+/* Elimina el borde azul del botón cuando está en estado activo o al recibir foco */
+.btn-primary {
+  border: none; /* Asegura que el borde predeterminado no se muestre */
+  background-color: salmon; /* Color de fondo personalizado */
+}

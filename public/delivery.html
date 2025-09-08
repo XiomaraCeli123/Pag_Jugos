@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jugos Suly's </title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/css/all.min.css"
+    integrity="sha512-xh6O/CkQoPOWDdYTDqeRdPCVd1SpvCA9XXcUnZS2FmJNp1coAFzvtCN9BmamE+4aHK8yyUHUSCcJHgXloTyT2A=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="https://unpkg.com/flickity@2/dist/flickity.min.css">
+  <link rel="stylesheet" href="./estilos/style_delivery.css">
+
+</head>
+
+<!-- SECCION INICIO -->
+<section id="inicio">
+  <header>
+    <div class="contenido-header">
+      <div class="logo">
+        <h1>Suly's</h1>
+      </div>
+      <nav id="nav">
+        <ul>
+          <li>
+            <a href="./index.html" onclick="seleccionar()">
+              <i class="fa-sharp-duotone fa-solid fa-house"></i>
+              <span>Inicio</span>
+            </a>
+          </li>
+          <li>
+            <a href="./carta.html" onclick="seleccionar()">
+              <i class="fa-sharp-duotone fa-solid fa-utensils"></i>
+              <span>Carta</span>
+            </a>
+          </li>
+          <li>
+            <a href="./sobre_nosotros.html" onclick="seleccionar()">
+              <i class="fa-sharp-duotone fa-solid fa-users"></i>
+              <span>Sobre Nosotros</span>
+            </a>
+          </li>
+          <li>
+            <a href="./novedades.html" onclick="seleccionar()">
+              <i class="fa-sharp-duotone fa-solid fa-hand-point-up"></i>
+              <span>Novedades</span>
+            </a>
+          </li>
+          <li>
+            <a href="./delivery.html" onclick="seleccionar()">
+              <i class="fa-sharp-duotone fa-solid fa-truck-fast"></i>
+              <span>Delivery</span>
+            </a>
+          </li>
+          <li>
+            <a href="./contactanos.html" onclick="seleccionar()">
+              <i class="fa-sharp-duotone fa-solid fa-square-envelope"></i>
+              <span>Contáctanos</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="social">
+        <a href="tel:+51 936 613 453">
+          <i class="fa-brands fa-whatsapp"></i>
+        </a>
+
+        <a href="https://www.facebook.com/xiomara.celi.92?locale=es_LA">
+          <i class="fa-brands fa-facebook"></i>
+        </a>
+
+        <a href="https://www.instagram.com/xiomaraceli5/?utm_source=ig_web_button_share_sheet">
+          <i class="fa-brands fa-instagram"></i>
+        </a>
+      </div>
+
+      <div class="nav-responsive" id="bar" onclick="mostrarOcultarMenu()">
+        <i class="fa-solid fa-bars"></i>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <article>
+      <!-- banner -->
+      <section id="inicio" class="section banner">
+        <div class="container">
+          <div class="banner-content">
+            <h1 class="h1 banner-title">
+              Recibe tus jugos frescos en la puerta
+            </h1>
+            <button href="https://www.youtube.com/@bercoder" target="_blank" class="button">
+              de tu hogar
+            </button>
+            <form action="" class="newsletter-form">
+              <input type="number" placeholder="Ingrese el número de seguimiento" class="input-newsletter" />
+              <button class="btn btn-primary">Controlar</button>
+            </form>
+          </div>
+          <div class="banner-img">
+            <figure>
+              <img class="w-100" src="./imagenes/img-banner.png" alt="img-banner-inteligencia artifial" />
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- servicios -->
+      <section id="sobreNosotros" class="section service">
+        <div class="container">
+          <h2 class="h3 section-title">Cómo funciona nuestro servicio</h2>
+          <p class="section-text">
+            Disfruta de nuestros deliciosos jugos y batidos en la comodidad de tu hogar. 
+            Aquí te explicamos cómo funciona nuestro servicio de entrega rápida.
+          </p>
+          <ul class="grid-list">
+            <li>
+              <div class="service-card">
+                <div class="card-icon">
+                  <img src="./imagenes/reserva.svg" alt="pedidos" />
+                </div>
+                <p class="h6 card-pasos">Paso 1</p>
+                <h3 class="h5 card-title">Haz tu pedido</h3>
+                <p class="card-text">
+                  Elige tus jugos y batidos favoritos de nuestro extenso menú y 
+                  realiza tu pedido a través de nuestra página web o app.
+                </p>
+              </div>
+            </li>
+            <li>
+              <div class="service-card">
+                <div class="card-icon">
+                  <img src="./imagenes/empacar.svg" alt="pedidos" />
+                </div>
+                <p class="h6 card-pasos">Paso 2</p>
+                <h3 class="h5 card-title">Preparamos tu pedido</h3>
+                <p class="card-text">
+                  Nuestros expertos preparan tu pedido con ingredientes frescos y de calidad, 
+                  asegurando que cada jugo sea delicioso y nutritivo.
+                </p>
+              </div>
+            </li>
+            <li>
+              <div class="service-card">
+                <div class="card-icon">
+                  <img src="./imagenes/transporte.svg" alt="pedidos" />
+                </div>
+                <p class="h6 card-pasos">Paso 3</p>
+                <h3 class="h5 card-title">Transporte</h3>
+                <p class="card-text">
+                  Una vez listo, tu pedido se envía con cuidado para
+                  garantizar que llegue fresco y en perfectas condiciones.
+                </p>
+              </div>
+            </li>
+            <li>
+              <div class="service-card">
+                <div class="card-icon">
+                  <img src="/imagenes/delivery.svg" alt="pedidos" />
+                </div>
+                <p class="h6 card-pasos">Paso 4</p>
+                <h3 class="h5 card-title">Entrega en tu puerta</h3>
+                <p class="card-text">
+                  Recibe tu pedido en la puerta de tu casa, listo para disfrutar. ¡Es así de fácil!
+                </p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- acerca de nosotros  ( about) -->
+      <section class="section about">
+        <div class="container">
+          <figure class="about-img">
+            <img src="./imagenes/red-car.png" class="w-100" width="500" height="580" loading="lazy" alt="about-img1" />
+          </figure>
+          <div class="about-content">
+            <h2 class="h3 section-title">Te entregamos de inmediato</h2>
+            <p class="section-subtitle">
+              Tus jugos frescos, directo a tu puerta en minutos. En nuestra juguería Sulys, nos enorgullece ofrecerte
+              un
+              servicio de entrega a domicilio rápido y eficiente. Nuestro compromiso es preparar tus jugos y batidos
+              exprés para asegurar una entrega inmediata a tu hogar u oficina. ¿Estás antojado de un delicioso batido
+              energético o un refrescante jugo detox? No esperes más, nuestro equipo de reparto dedicado estará en
+              camino en tiempo récord para asegurarte que disfrutes de tus jugos recién hechos. Además, con nuestra
+              tecnología de seguimiento de pedidos, podrás saber en tiempo real el estado de tu entrega. Tu satisfacción
+              y tu tiempo son nuestra prioridad. ¡Te garantizamos que tu jugo estará en tus manos en un abrir y cerrar
+              de ojos! ¿Listo para saborear la frescura en minutos? ¡Haz tu pedido ahora y déjanos encargarnos del
+              resto!
+            </p>
+            <a href="./pago.html" class="btn btn-primary">Ver más</a>
+          </div>
+        </div>
+      </section>
+
+      <!--  #FEATURES -->
+      <section class="section features" id="features" aria-label="features">
+        <div class="container">
+          <h2 class="h3 section-title">Ventajas de Nuestro Servicio</h2>
+          <p class="section-subtitle">
+            Disfruta de una variedad de jugos frescos y saludables, entregados directamente a tu puerta con la mejor calidad.
+          </p>
+          <ul class="grid-list">
+            <li>
+              <div class="features-card">
+                <data class="card-number" value="01">01</data>
+                <h3 class="h3 card-title">Fácil de ordenar.</h3>
+                <p class="card-text">
+                  Realiza tu pedido de manera rápida y sencilla a través de nuestra página web o app. ¡Es muy fácil!
+                </p>
+              </div>
+            </li>
+
+            <li>
+              <div class="features-card">
+                <data class="card-number" value="02">02</data>
+                <h3 class="h3 card-title">Pago seguro contra entrega.</h3>
+                <p class="card-text">
+                  Ofrecemos la opción de pago contra entrega para que disfrutes de tus jugos sin preocupaciones.
+                </p>
+              </div>
+            </li>
+
+            <li>
+              <div class="features-card">
+                <data class="card-number" value="03">03</data>
+                <h3 class="h3 card-title">Seguimiento en tiempo real.</h3>
+                <p class="card-text">
+                  Con nuestro sistema de seguimiento en vivo, podrás saber exactamente cuándo llegará tu pedido.
+                </p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- SECCION CONTACTO Y PIE DE PAGINA -->
+      <section id="contacto">
+        <div class="fila">
+          <div class="col">
+            <h1>Suly's</h1>
+          </div>
+          <div class="col">
+            <h3>Menú</h3>
+            <a href="./index.html">Inicio</a>
+            <a href="./carta.html">Carta</a>
+            <a href="./sobre_nosotros.html">Sobre Nosotros</a>
+            <a href="./novedades.html">Novedades</a>
+            <a href="./delivery.html">Delivery</a>
+          </div>
+          <div class="col">
+            <h3>Cheffs</h3>
+            <a href="#">Damaris Q.</a>
+            <a href="#">Jeremy M.</a>
+          </div>
+          <div class="col">
+            <h3>Social Media</h3>
+            <div class="media">
+              <i class="fa-brands fa-whatsapp"></i> <a href="tel:+51 936 613 453">Whatsaap</a>
+            </div>
+            <div class="media">
+              <i class="fa-brands fa-facebook"></i> <a
+                href="https://www.facebook.com/xiomara.celi.92?locale=es_LA">Facebook</a>
+            </div>
+
+            <div class="media">
+              <i class="fa-brands fa-instagram"></i> <a
+                href="https://www.instagram.com/xiomaraceli5/?utm_source=ig_web_button_share_sheet">Instagram</a>
+            </div>
+          </div>
+          <div class="col">
+            <h3>Contacto</h3>
+            <input type="text" placeholder="Tu correo">
+            <input type="submit" class="enviar">
+          </div>
+        </div>
+      </section>
+
+      </body>
+
+</html>

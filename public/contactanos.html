@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contactanos</title>
+
+    <!-- Fonts and Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/css/all.min.css"
+        integrity="sha512-xh6O/CkQoPOWDdYTDqeRdPCVd1SpvCA9XXcUnZS2FmJNp1coAFzvtCN9BmamE+4aHK8yyUHUSCcJHgXloTyT2A=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://unpkg.com/flickity@2/dist/flickity.min.css">
+    <link rel="stylesheet" href="./estilos/style_contactanos.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Arimo&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Arimo&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <section id="inicio">
+        <header>
+            <div class="contenido-header">
+                <div class="logo">
+                    <h1>Suly's</h1>
+                </div>
+                <nav id="nav">
+                    <ul>
+                        <li>
+                            <a href="./index.html" onclick="seleccionar()">
+                                <i class="fa-sharp-duotone fa-solid fa-house"></i>
+                                <span>Inicio</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="./carta.html" onclick="seleccionar()">
+                                <i class="fa-sharp-duotone fa-solid fa-utensils"></i>
+                                <span>Carta</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="./sobre_nosotros.html" onclick="seleccionar()">
+                                <i class="fa-sharp-duotone fa-solid fa-users"></i>
+                                <span>Sobre Nosotros</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="./novedades.html" onclick="seleccionar()">
+                                <i class="fa-sharp-duotone fa-solid fa-hand-point-up"></i>
+                                <span>Novedades</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="./delivery.html" onclick="seleccionar()">
+                                <i class="fa-sharp-duotone fa-solid fa-truck-fast"></i>
+                                <span>Delivery</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="./contactanos.html" onclick="seleccionar()">
+                                <i class="fa-sharp-duotone fa-solid fa-square-envelope"></i>
+                                <span>Contáctanos</span>
+                            </a>
+                        </li>
+                    </ul>
+                </nav>
+
+                <div class="social">
+                    <a href="tel:+51 936 613 453">
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </a>
+
+                    <a href="https://www.facebook.com/xiomara.celi.92?locale=es_LA">
+                        <i class="fa-brands fa-facebook"></i>
+                    </a>
+
+                    <a href="https://www.instagram.com/xiomaraceli5/?utm_source=ig_web_button_share_sheet">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+                </div>
+
+                <div class="nav-responsive" id="bar" onclick="mostrarOcultarMenu()">
+                    <i class="fa-solid fa-bars"></i>
+                </div>
+            </div>
+        </header>
+    </section>
+
+
+
+   <!-- Contact Form Section -->
+<section id="contacto">
+    <div class="contact-container">
+        <form action="http://localhost:3000/submit-form" method="POST" class="contact-left">
+            <div class="contact-left-title">
+                <h2>Contáctenos</h2>
+                <hr>
+            </div>
+            <input type="text" name="nombre" placeholder="Nombre" class="contact-inputs" required>
+            <input type="email" name="correo" placeholder="Correo electrónico" class="contact-inputs" required>
+            <textarea name="mensaje" placeholder="Mensaje" class="contact-inputs" required></textarea>
+            <button type="submit">Enviar<img src="imagenes/arrow_icon.png" alt="this is the submit icon"></button>
+        </form>
+        <div class="contact-right">
+            <img src="imagenes/contactanos.png" alt="img right background">
+        </div>
+    </div>
+</section>
+
+
+
+
+    <section id="pie">
+        <div class="fila">
+            <div class="col">
+                <h1>Suly's</h1>
+            </div>
+            <div class="col">
+                <h3>Menú</h3>
+                <a href="./index.html">Inicio</a>
+                <a href="./carta.html">Carta</a>
+                <a href="./sobre_nosotros.html">Sobre Nosotros</a>
+                <a href="./novedades.html">Novedades</a>
+                <a href="./delivery.html">Delivery</a>
+            </div>
+            <div class="col">
+                <h3>Cheffs</h3>
+                <a href="#">Damaris Q.</a>
+                <a href="#">Jeremy M.</a>
+            </div>
+            <div class="col">
+                <h3>Social Media</h3>
+                <div class="media">
+                    <i class="fa-brands fa-whatsapp"></i> <a href="tel:+51 936 613 453">Whatsaap</a>
+                </div>
+                <div class="media">
+                    <i class="fa-brands fa-facebook"></i> <a
+                        href="https://www.facebook.com/xiomara.celi.92?locale=es_LA">Facebook</a>
+                </div>
+
+                <div class="media">
+                    <i class="fa-brands fa-instagram"></i> <a
+                        href="https://www.instagram.com/xiomaraceli5/?utm_source=ig_web_button_share_sheet">Instagram</a>
+                </div>
+            </div>
+            <div class="col">
+                <h3>Contacto</h3>
+                <input type="text" placeholder="Tu correo">
+                <input type="submit" class="enviar">
+            </div>
+        </div>
+    </section>
+
+
+</body>
+
+</html>

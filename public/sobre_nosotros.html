@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Sobre Nosotros</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/css/all.min.css"
+        integrity="sha512-xh6O/CkQoPOWDdYTDqeRdPCVd1SpvCA9XXcUnZS2FmJNp1coAFzvtCN9BmamE+4aHK8yyUHUSCcJHgXloTyT2A=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://unpkg.com/flickity@2/dist/flickity.min.css">
+    <link rel="stylesheet" href="./estilos/style_nosotros.css">
+</head>
+
+<body>
+
+    <!-- SECCION INICIO -->
+    <section id="inicio">
+        <header>
+            <div class="contenido-header">
+                <div class="logo">
+                    <h1>Suly's</h1>
+                </div>
+                <nav id="nav">
+                    <ul>
+                        <li>
+                            <a href="./index.html" onclick="seleccionar()">
+                                <i class="fa-sharp-duotone fa-solid fa-house"></i>
+                                <span>Inicio</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="./carta.html" onclick="seleccionar()">
+                                <i class="fa-sharp-duotone fa-solid fa-utensils"></i>
+                                <span>Carta</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="./sobre_nosotros.html" onclick="seleccionar()">
+                                <i class="fa-sharp-duotone fa-solid fa-users"></i>
+                                <span>Sobre Nosotros</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="./novedades.html" onclick="seleccionar()">
+                                <i class="fa-sharp-duotone fa-solid fa-hand-point-up"></i>
+                                <span>Novedades</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="./delivery.html" onclick="seleccionar()">
+                                <i class="fa-sharp-duotone fa-solid fa-truck-fast"></i>
+                                <span>Delivery</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="./contactanos.html" onclick="seleccionar()">
+                                <i class="fa-sharp-duotone fa-solid fa-square-envelope"></i>
+                                <span>Contáctanos</span>
+                            </a>
+                        </li>
+                    </ul>
+                </nav>
+
+                <div class="social">
+                    <a href="tel:+51 936 613 453">
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </a>
+
+                    <a href="https://www.facebook.com/xiomara.celi.92?locale=es_LA">
+                        <i class="fa-brands fa-facebook"></i>
+                    </a>
+
+                    <a href="https://www.instagram.com/xiomaraceli5/?utm_source=ig_web_button_share_sheet">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+                </div>
+
+                <div class="nav-responsive" id="bar" onclick="mostrarOcultarMenu()">
+                    <i class="fa-solid fa-bars"></i>
+                </div>
+            </div>
+        </header>
+
+        <main>
+            <section class="acerca-de">
+                <div class="contenedor">
+                    <h2 class="sobre-nosotros">Sobre nosotros</h2>
+                    <h3 class="slogan">En esta sección encontrarás la historia de cómo se creó nuestra empresa, 
+                        cuál fue nuestra inspiración y cómo hemos evolucionado a lo largo del tiempo</h3>
+                    <br><br>
+                    <p class="parrafo" style="font-size: 1.2em;">Nuestra juguería nació del deseo de ofrecer opciones saludables y deliciosas en un mundo 
+                        lleno de alimentos procesados. Desde nuestros inicios, nos hemos comprometido a usar ingredientes frescos, 
+                        orgánicos y de temporada para crear jugos y batidos que nutren el cuerpo y alegran el alma.</p>
+                    <br>
+                    <p class="parrafo" style="font-size: 1.2em;"><strong>Misión:</strong> Brindar a nuestros clientes bebidas saludables y sabrosas que mejoren su bienestar 
+                        y los conecten con la frescura de la naturaleza. 
+                        <br><br>
+                        <strong>Visión:</strong> Ser reconocidos como la juguería líder en la comunidad, promoviendo un estilo de vida saludable 
+                        y sostenible a través de nuestras innovadoras recetas y un excelente servicio al cliente.</p>
+                    <br>
+                    <p class="parrafo" style="font-size: 1.2em;"><strong>Valores:</strong> Creemos en la calidad, la sostenibilidad y la atención al cliente. 
+                        Cada jugo que preparamos refleja nuestra pasión por la salud y el bienestar, y nos esforzamos por 
+                        crear un ambiente acogedor para todos nuestros visitantes.</p>
+                    <br>
+                    <p class="parrafo" style="font-size: 1.2em;">Con un equipo apasionado y dedicado, estamos aquí para acompañarte en tu camino hacia 
+                        un estilo de vida más saludable. ¡Ven a visitarnos y descubre el sabor de lo natural!</p>
+                </div>
+            </section>
+              
+            <section class="galeria">
+                <div class="sesgoarriba"></div>
+                <div class="imagenes none">
+                    <img src="./imagenes/1.jpg" alt="">
+                </div>
+                <div class="imagenes">
+                    <img src="./imagenes/3.jpg" alt="">
+                </div>
+                <div class="imagenes">
+                    <img src="./imagenes/2.jpg" alt="">
+                    <div></div>
+                </div>
+                </div>
+                <div class="imagenes">
+                    <img src="./imagenes/4.jpg" alt="">
+
+                </div>
+                <div class="imagenes none">
+                    <img src="./imagenes/5.jpg" alt="">
+                </div>
+                <div class="sesgoabajo"></div>
+            </section>
+            <section class="miembros">
+                <div class="contenedor">
+                    <h2 class="sobre-nosotros">NUESTRA PROPUESTA DE VALOR</h2>
+                    <h3 class="slogan">Lo que ofrecemos para ti</h3>
+                    <div class="cards">
+                        <div class="card">
+                            <img src="./imagenes/5.jpg" alt="">
+                            <h4>1.variedad de opciones refrescantes</h4>
+                            <p>Hemos creado un extenso menú
+                                de jugos y batidos, diseñados
+                                cuidadosamente para satisfacer todos los
+                                gustos y necesidades.</p>
+                        </div>
+                        <div class="card">
+                            <img src="./imagenes/4.jpg" alt="">
+                            <h4>2.ingredientes frescos y de calidad</h4>
+                            <p>Nos enorgullece trabajar con los
+                                mejores proveedores de frutas y
+                                verduras frescas de la región.</p>
+                        </div>
+                        <div class="card">
+                            <img src="./imagenes/imagen3.avif" alt="">
+                            <h4>3.experiencia personalizada</h4>
+                            <p>Creemos que cada cliente es
+                                único, por lo que nos
+                                esforzamos por brindar una experiencia
+                                personalizada.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="fondo">
+                <div class="sesgoarriba"></div>
+                <div class="contenedor">
+                    <h2 class="titulo-patrocinadores">Nuestros logros</h2>
+                    <h3 class="subtitulo-patrocinadores">Conoce a algunos de nuestras historias</h3>
+                    <div class="clientes">
+                        <div class="cliente">
+                            <img src="./imagenes/caption.jpg" alt="">
+                        </div>
+                        <div class="cliente">
+                            <img src="./imagenes/dsc-5252-largejpg.jpg" alt="">
+                        </div>
+                        <div class="cliente">
+                            <img src="./imagenes/657ab8c1f95002-asesoramiento-profesional-para-juguerias-restaurantes-y-mas-lima-30931_4.jpg"
+                                alt="">
+                        </div>
+                    </div>
+                    <h3 class="subtitulo-patrocinadores especial">y muchos más clientes...</h3>
+                </div>
+                <div class="sesgoabajo-unico"></div>
+            </section>
+        </main>
+
+        <section id="contacto">
+            <div class="fila">
+                <div class="col">
+                    <h1>Suly's</h1>
+                </div>
+                <div class="col">
+                    <h3>Menú</h3>
+                    <a href="./index.html">Inicio</a>
+                    <a href="./carta.html">Carta</a>
+                    <a href="./sobre_nosotros.html">Sobre Nosotros</a>
+                    <a href="./novedades.html">Novedades</a>
+                    <a href="./delivery.html">Delivery</a>
+                </div>
+                <div class="col">
+                    <h3>Cheffs</h3>
+                    <a href="#">Damaris Q.</a>
+                    <a href="#">Jeremy M.</a>
+                </div>
+                <div class="col">
+                    <h3>Social Media</h3>
+                    <div class="media">
+                        <i class="fa-brands fa-whatsapp"></i> <a href="tel:+51 936 613 453">Whatsaap</a>
+                    </div>
+                    <div class="media">
+                        <i class="fa-brands fa-facebook"></i> <a
+                            href="https://www.facebook.com/xiomara.celi.92?locale=es_LA">Facebook</a>
+                    </div>
+
+                    <div class="media">
+                        <i class="fa-brands fa-instagram"></i> <a
+                            href="https://www.instagram.com/xiomaraceli5/?utm_source=ig_web_button_share_sheet">Instagram</a>
+                    </div>
+                </div>
+                <div class="col">
+                    <h3>Contacto</h3>
+                    <input type="text" placeholder="Tu correo">
+                    <input type="submit" class="enviar">
+                </div>
+            </div>
+        </section>
+</body>
+
+</html>

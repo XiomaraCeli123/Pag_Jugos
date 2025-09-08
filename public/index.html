@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jugos Suly's</title>
+    <!-- Font Awesome para íconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/css/all.min.css"
+        integrity="sha512-xh6O/CkQoPOWDdYTDqeRdPCVd1SpvCA9XXcUnZS2FmJNp1coAFzvtCN9BmamE+4aHK8yyUHUSCcJHgXloTyT2A=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- Flickity para carrusel -->
+    <link rel="stylesheet" href="https://unpkg.com/flickity@2/dist/flickity.min.css">
+    <!-- Estilos personalizados -->
+    <link rel="stylesheet" href="./estilos/style_indext.css">
+</head>
+
+<body>
+    <!-- SECCIÓN INICIO -->
+    <section id="inicio">
+        <header>
+            <div class="contenido-header">
+                <div class="logo">
+                    <h1>Suly's</h1>
+                </div>
+                <nav id="nav">
+                    <ul>
+                        <!-- Menu de navegación -->
+                        <li>
+                            <a href="./index.html">
+                                <i class="fa-solid fa-house"></i>
+                                <span>Inicio</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="./carta.html">
+                                <i class="fa-solid fa-utensils"></i>
+                                <span>Carta</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="./sobre_nosotros.html">
+                                <i class="fa-solid fa-users"></i>
+                                <span>Sobre Nosotros</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="./novedades.html">
+                                <i class="fa-solid fa-hand-point-up"></i>
+                                <span>Novedades</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="./delivery.html">
+                                <i class="fa-solid fa-truck-fast"></i>
+                                <span>Delivery</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="./contactanos.html">
+                                <i class="fa-solid fa-envelope"></i>
+                                <span>Contáctanos</span>
+                            </a>
+                        </li>
+                    </ul>
+                </nav>
+
+                <!-- Redes sociales -->
+                <div class="social">
+                    <a href="tel:+51 936 613 453">
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </a>
+                    <a href="https://www.facebook.com/xiomara.celi.92?locale=es_LA">
+                        <i class="fa-brands fa-facebook"></i>
+                    </a>
+                    <a href="https://www.instagram.com/xiomaraceli5/?utm_source=ig_web_button_share_sheet">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+                </div>
+
+                <!-- Menú responsive -->
+                <div class="nav-responsive" id="bar" onclick="mostrarOcultarMenu()">
+                    <i class="fa-solid fa-bars"></i>
+                </div>
+            </div>
+        </header>
+
+        <!-- Carrusel de imágenes -->
+        <div class="carrusel">
+            <div class="gallery js-flickity"
+                data-flickity-options='{ "wrapAround":true, "pageDots": false, "autoPlay": true}'>
+                <div class="gallery-cell">
+                    <img src="./imagenes/2534753978.png" alt="Imagen 1">
+                </div>
+                <div class="gallery-cell">
+                    <img src="./imagenes/banne2.png" alt="Imagen 2">
+                </div>
+                <div class="gallery-cell">
+                    <img src="./imagenes/banner3.png" alt="Imagen 3">
+                </div>
+                <div class="gallery-cell">
+                    <img src="./imagenes/banner4.png" alt="Imagen 4">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de productos -->
+    <section id="product1" class="section-p1">
+        <h2>Nuestros Productos</h2>
+        <p>REGALOS IDEALES PARA PAPÁ</p>
+        <section id="feature" class="section-p1">
+            <!-- Productos destacados -->
+            <div class="fe-box">
+                <img src="./imagenes/batido-fresa_105495-418.avif" alt="Flower Overdose">
+                <h6>Flower Overdose</h6>
+            </div>
+            <div class="fe-box">
+                <img src="./imagenes/papaya.jpg" alt="Acqua di Praga">
+                <h6>Acqua di Praga</h6>
+            </div>
+            <div class="fe-box">
+                <img src="./imagenes/hamburgues.jpg" alt="Dilis Classic Collection">
+                <h6>Dilis Classic Collection</h6>
+            </div>
+            <div class="fe-box">
+                <img src="./imagenes/Crepes-Waffles-03-770x466.jpg" alt="Masha'ari Zirconia Arabia">
+                <h6>Masha'ari Zirconia Arabia</h6>
+            </div>
+            <div class="fe-box">
+                <img src="./imagenes/triple.jpg" alt="Candy Passion Dilís Parfum">
+                <h6>Candy Passion Dilís Parfum</h6>
+            </div>
+        </section>
+
+        <!-- Sección de información -->
+        <section class="info container">
+            <div class="info-1">
+                <img src="./imagenes/Noticia-Continúa-la-búsqueda-de-jugos-saludables-y-funcionales-en-Europa-2-1-removebg-preview.png"
+                    alt="Descuentos">
+            </div>
+            <div class="info-2">
+                <h2>DESCUENTOS SOLO LOS DÍAS LUNES</h2>
+                <p>PROMOCIÓN IMPERDIBLE: ¡COMIENZA TU SEMANA CON NOSOTROS Y NUESTRAS REBAJAS SALUDABLES!</p>
+                <a href="#" class="btn-1">INFORMACIÓN</a>
+            </div>
+        </section>
+
+        <!-- Sección de servicios -->
+        <section class="services container">
+            <div class="services-1">
+                <img src="./imagenes/115362.png" alt="Jugos">
+                <h3>Jugos</h3>
+                <p>Nuestros jugos hechos con las frutas más frescas y naturales te refrescarán hasta la última gota.</p>
+            </div>
+            <div class="services-1">
+                <img src="./imagenes/kkk.png" alt="Postres">
+                <h3>Postres</h3>
+                <p>Disfruta de nuestros postres recién salidos del horno para degustar hasta el último mordisco.</p>
+            </div>
+            <div class="services-1">
+                <img src="./imagenes/png-clipart-hamburger-sticker-computer-icons-food-realistic-burger-miscellaneous-white.png"
+                    alt="Hamburguesas">
+                <h3>Hamburguesas</h3>
+                <p>Escoge entre una gran variedad de hamburguesas según tu gusto.</p>
+            </div>
+        </section>
+
+        <!-- Sección de testimonios -->
+        <section class="testi container">
+            <h2>¿Por qué elegirnos?</h2>
+            <div class="testi-content">
+                <div class="testi-1">
+                    <img src="./imagenes/INGREDIENTES.jpg" alt="Recetas caseras">
+                    <h3>SIÉNTETE EN CASA CON NUESTRAS RECETAS</h3>
+                    <p>Usamos ingredientes seleccionados para ofrecer un producto fresco y sin preservantes.</p>
+                </div>
+                <div class="testi-1">
+                    <img src="./imagenes/piramide-dieta-equilibrada-768x512.jpg" alt="Seguridad alimentaria">
+                    <h3>NOSOTROS TE CUIDAMOS</h3>
+                    <p>Cumplimos con protocolos de bioseguridad para asegurar la inocuidad de nuestros productos.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección contacto -->
+        <section id="contacto">
+            <div class="fila">
+                <div class="col">
+                    <h1>Suly's</h1>
+                </div>
+                <div class="col">
+                    <h3>Menú</h3>
+                    <a href="./index.html">Inicio</a>
+                    <a href="./carta.html">Carta</a>
+                    <a href="./sobre_nosotros.html">Sobre Nosotros</a>
+                    <a href="./novedades.html">Novedades</a>
+                    <a href="./delivery.html">Delivery</a>
+                </div>
+                <div class="col">
+                    <h3>Chefs</h3>
+                    <a href="#">Damaris Q.</a>
+                    <a href="#">Jeremy M.</a>
+                </div>
+                <div class="col">
+                    <h3>Social Media</h3>
+                    <div class="media">
+                        <i class="fa-brands fa-whatsapp"></i> <a href="tel:+51 936 613 453">WhatsApp</a>
+                    </div>
+                    <div class="media">
+                        <i class="fa-brands fa-facebook"></i> <a
+                            href="https://www.facebook.com/xiomara.celi.92?locale=es_LA">Facebook</a>
+                    </div>
+                    <div class="media">
+                        <i class="fa-brands fa-instagram"></i> <a
+                            href="https://www.instagram.com/xiomaraceli5/?utm_source=ig_web_button_share_sheet">Instagram</a>
+                    </div>
+                </div>
+                <div class="col">
+                    <h3>Contacto</h3>
+                    <input type="text" placeholder="Tu correo">
+                    <input type="submit" class="enviar">
+                </div>
+            </div>
+        </section>
+
+        <!-- Scripts -->
+        <script src="https://unpkg.com/flickity@2/dist/flickity.pkgd.min.js"></script>
+        <script src="./js/indext.js"></script>
+    </section>
+</body>
+
+</html>

@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.1/css/all.min.css"
+    integrity="sha512-MV7K8+y+gLIBoVD59lQIYicR65iaqukzvf/nwasF0nqhPay5w/9lJmVM2hMDcnK1OnMGCdVK+iQrJ7lzPJQd1w=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="./estilos/style_novedades.css">
+  <title>Novedades</title>
+</head>
+
+<body>
+  <!-- SECCION INICIO -->
+  <section id="inicio">
+    <header>
+      <div class="contenido-header">
+        <div class="logo">
+          <h1>Suly's</h1>
+        </div>
+        <nav id="nav">
+          <ul>
+            <li>
+              <a href="./index.html" onclick="seleccionar()">
+                <i class="fa-sharp-duotone fa-solid fa-house"></i>
+                <span>Inicio</span>
+              </a>
+            </li>
+            <li>
+              <a href="./carta.html" onclick="seleccionar()">
+                <i class="fa-sharp-duotone fa-solid fa-utensils"></i>
+                <span>Carta</span>
+              </a>
+            </li>
+            <li>
+              <a href="./sobre_nosotros.html" onclick="seleccionar()">
+                <i class="fa-sharp-duotone fa-solid fa-users"></i>
+                <span>Sobre Nosotros</span>
+              </a>
+            </li>
+            <li>
+              <a href="./novedades.html" onclick="seleccionar()">
+                <i class="fa-sharp-duotone fa-solid fa-hand-point-up"></i>
+                <span>Novedades</span>
+              </a>
+            </li>
+            <li>
+              <a href="./delivery.html" onclick="seleccionar()">
+                <i class="fa-sharp-duotone fa-solid fa-truck-fast"></i>
+                <span>Delivery</span>
+              </a>
+            </li>
+            <li>
+              <a href="./contactanos.html" onclick="seleccionar()">
+                <i class="fa-sharp-duotone fa-solid fa-square-envelope"></i>
+                <span>Contáctanos</span>
+              </a>
+            </li>
+          </ul>
+        </nav>
+
+        <div class="social">
+          <a href="tel:+51 936 613 453">
+            <i class="fa-brands fa-whatsapp"></i>
+          </a>
+
+          <a href="https://www.facebook.com/xiomara.celi.92?locale=es_LA">
+            <i class="fa-brands fa-facebook"></i>
+          </a>
+
+          <a href="https://www.instagram.com/xiomaraceli5/?utm_source=ig_web_button_share_sheet">
+            <i class="fa-brands fa-instagram"></i>
+          </a>
+        </div>
+
+        <div class="nav-responsive" id="bar" onclick="mostrarOcultarMenu()">
+          <i class="fa-solid fa-bars"></i>
+        </div>
+      </div>
+    </header>
+
+    <!-- SECCION SOBRE MI -->
+    <section class="sobremi" id="sobremi">
+      <div class="contenido-seccion">
+        <h2 class="titulo-seccion">Nuestras</h2>
+        <h3>Novedades</h3>
+
+        <p class="especial">En esta seccion encontraras consejos de buena alimentación,</p>
+        <p>tips de dietas y beneficios de las frutas,
+          que te brindara buena información para tu bienestar fisico y puedas tener una vida saludable.
+        </p>
+
+        <div class="fila">
+          <div class="col">
+            <i class="fa-solid fa-user"></i>
+            <span class="titulo-detalle">CONSEJOS DE BUENA ALIMENTACIÓN:</span>
+            <p>Existen muchos consejos para tener una buena alimentación, pero el más importante es que te alimentes
+              de cosas saludables y evitar la comida chatarra, ya que consumir comida chatarra en exceso podría causar
+              enfermedades como la diabetes, sobrepeso, colesterol y problemas a la columna por el peso excesivo de tu
+              cuerpo.</p>
+          </div>
+          <div class="col">
+            <i class="fa-solid fa-location-pin"></i>
+            <span class="titulo-detalle">TIPS DE DIETAS:</span>
+            <p>Las frutas son una fuente natural y abundante de vitaminas y minerales esenciales para el
+              funcionamiento adecuado del cuerpo. Proporcionan nutrientes como la vitamina C, el potasio y
+              el ácido fólico, que ayudan a mantener un sistema inmunológico fuerte, la función celular adecuada
+              y la prevención de enfermedades.</p>
+          </div>
+          <div class="col">
+            <i class="fa-solid fa-flag"></i>
+            <span class="titulo-detalle">BENEFICIOS DE LAS FRUTAS:</span>
+            <p>Fuente rica de vitaminas y minerales: Las frutas son una fuente natural y abundante de vitaminas
+              y minerales esenciales para el funcionamiento adecuado del cuerpo. Proporcionan nutrientes como la
+              vitamina C, el potasio y el ácido fólico, que ayudan a mantener un sistema inmunológico fuerte,
+              la función celular adecuada y la prevención de enfermedades.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="container">
+      <img src="./imagenes/fondo.png" alt="">
+    </div>
+
+    <!-- SECCION RESUMEN -->
+    <section class="resumen" id="resumen">
+      <div class="contenido-seccion">
+        <h2 class="titulo-seccion">Mas sobre</h2>
+        <h3>BENEFICIOS DE LOS JUGOS</h3>
+        <div class="info">
+          <div class="col">
+            <span class="titulo">Buena Alimentación</span>
+            <table>
+              <tr>
+                <td class="datos">
+                </td>
+                <td rowspan="2" class="descripcion">
+                  La papaya es rica en vitaminas y minerales
+                  como vitamina C, vitamina A, vitamina E, potasio y ácido fólico,
+                  esenciales para el buen funcionamiento del organismo.
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <h4>Fuente de nutrientes:</h4>
+                </td>
+              </tr>
+            </table>
+            <table>
+              <tr>
+                <td class="datos">
+                </td>
+                <td rowspan="2" class="descripcion">
+                  Contiene una enzima llamada papaína,
+                  que ayuda a descomponer las proteínas y facilita
+                  la digestión.
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <h4>Mejora la digestión:</h4>
+                </td>
+              </tr>
+            </table>
+          </div>
+          <div class="col">
+            <span class="titulo">Cuerpo Sano</span>
+            <table>
+              <tr>
+                <td class="datos">
+                </td>
+                <td rowspan="2" class="descripcion">
+                  Su alto contenido en vitamina C contribuye a mantener un sistema
+                  inmunológico saludable y protege contra enfermedades e infecciones.
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <h4>Fortalece el sistema inmunológico:</h4>
+
+                </td>
+              </tr>
+            </table>
+            <table>
+              <tr>
+                <td class="datos">
+                </td>
+                <td rowspan="2" class="descripcion">
+                  La papaya es una excelente fuente de vitaminas y minerales esenciales
+                  para el cuerpo. Contiene vitamina C, vitamina A, vitamina E, folato, potasio
+                  y magnesio, entre otros.
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <h4>Rica en nutrientes:</h4>
+                </td>
+              </tr>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCION CONTACTO Y PIE DE PAGINA -->
+    <section id="contacto">
+      <div class="fila">
+        <div class="col">
+          <h1>Suly's</h1>
+        </div>
+        <div class="col">
+          <h3>Menú</h3>
+          <a href="./index.html">Inicio</a>
+          <a href="./carta.html">Carta</a>
+          <a href="./sobre_nosotros.html">Sobre Nosotros</a>
+          <a href="./novedades.html">Novedades</a>
+          <a href="./delivery.html">Delivery</a>
+        </div>
+        <div class="col">
+          <h3>Cheffs</h3>
+          <a href="#">Damaris Q.</a>
+          <a href="#">Jeremy M.</a>
+        </div>
+        <div class="col">
+          <h3>Social Media</h3>
+          <div class="media">
+            <i class="fa-brands fa-whatsapp"></i> <a href="tel:+51 936 613 453">Whatsaap</a>
+          </div>
+          <div class="media">
+            <i class="fa-brands fa-facebook"></i> <a
+              href="https://www.facebook.com/xiomara.celi.92?locale=es_LA">Facebook</a>
+          </div>
+
+          <div class="media">
+            <i class="fa-brands fa-instagram"></i> <a
+              href="https://www.instagram.com/xiomaraceli5/?utm_source=ig_web_button_share_sheet">Instagram</a>
+          </div>
+        </div>
+        <div class="col">
+          <h3>Contacto</h3>
+          <input type="text" placeholder="Tu correo">
+          <input type="submit" class="enviar">
+        </div>
+      </div>
+    </section>
+
+    <script src="./js/novedades.js"></script>
+</body>
+
+</html>
